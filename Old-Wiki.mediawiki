@@ -1,6 +1,6 @@
-This page contains the information from the old MorphMan wiki on http://rtkwiki.koohii.com/wiki/Morph_Man, which is now largely outdated, while other things still apply.  So be careful with what you read here. Go to the [[Home wiki page|https://github.com/ChangSpivey/MorphMan/wiki]] to read the new wiki.
+This page contains the information from the old MorphMan wiki on http://rtkwiki.koohii.com/wiki/Morph_Man, which is now largely outdated, while other things still apply.  So be careful with what you read here. Go to the [[Home|https://github.com/ChangSpivey/MorphMan/wiki]] page to read the new wiki.
 
-Please do not change information on this page, but copy the relevant information to [[Home|https://github.com/ChangSpivey/MorphMan/wiki]] or a new page. 
+Please do not change information on this page, but copy the relevant and up-to-date information to [[Home|https://github.com/ChangSpivey/MorphMan/wiki]] or a new page. 
 
 = Links =
 
