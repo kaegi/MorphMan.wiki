@@ -9,7 +9,7 @@ This plugin works for following languages:
 -   Japanese. In this case you will additionally need to install the _[Japanese Support](https://ankiweb.net/shared/info/3918629684)_ plugin in Anki.
 -   More languages can be easily added if that is requested and morpheme-splitting-tools are available for it.
 
-After restarting Anki you should see an entry called _morphman_ under _Tools -> Add-ons_.
+After restarting Anki you should see an entry called _morphman_ under _Tools -> Add-ons_. You will find some tips on the [[Usage|Usage]] page.
 
 ### Japanese cards on a 64-bit-only Linux distribution
 The Japanese Support plugin does not work on 64-bit-only Linux distributions. You will have to install mecab (tool to split japanese sentences into its morphemes) and its dictionary.
