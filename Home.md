@@ -1,6 +1,7 @@
-Welcome to the new MorphMan wiki (you can find the old one [here](http://rtkwiki.koohii.com/wiki/Morph_Man)).
-
-You might freely share your MorphMan insights, tips and tricks here to help fellow MorphMan users!
+# MorphMan
+MorphMan is an Anki plugin that reorders language cards based on the words you known. This
+__greatly__ optimizes your learning queue as you only get sentences with exactly one unknown word (see
+[I+1 principle](http://rtkwiki.koohii.com/wiki/I%2B1) for a more detailed explanation).
 
 # Installation
 
@@ -36,3 +37,9 @@ Anki shortcuts (these are important for effective studying):
 -   `!` when you want to suspend a note. Don't hesitate to delete cards that are not to your liking (wrong translation, wrong audio, too much swearing, ...) - if you're using SubtitleMemorize, you can always generate more.
 
 For best studying results you should always have a card with exactly one unknown word. Seeing new cards with two unknown words really is a sign that you should generate new ones.
+
+# This Wiki
+
+You might freely share your MorphMan insights, tips and tricks here to help fellow MorphMan users! A GitHub account is required for that.
+
+You can find the old MorphMan wiki [here](https://github.com/ChangSpivey/MorphMan/wiki/Old-MorphMan-Wiki)), which should ideally be dropped for a more recent version. Please only copy still relevant and up-to-date information from that page to the rest of the wiki. Please do not edit the old page, as it is meant to be dropped!
