@@ -2,10 +2,12 @@
 __greatly__ optimizes your learning queue as you only get sentences with exactly one unknown word (see
 [I+1 principle](http://rtkwiki.koohii.com/wiki/I%2B1) for a more detailed explanation).
 
+## Resources
+
  * [[Installation|Installation]]
  * [[Usage|Usage]]
 
-# This Wiki
+## This Wiki
 
 You might freely share your MorphMan insights, tips and tricks here to help fellow MorphMan users! A GitHub account is required for that.
 
