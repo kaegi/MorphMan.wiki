@@ -7,7 +7,8 @@ Please do not change information on this page, but copy the relevant and up-to-d
 * Video tutorials: http://www.youtube.com/playlist?list=PLogyLXIDS9mM0RHMmUhrwjuB_Gi_9Hxqa
 * Forum thread: http://forum.koohii.com/viewtopic.php?id=8074
 * Anki Plugin page: https://ankiweb.net/shared/info/1248316808 (link no longer works)
-* Files on GitHub: https://github.com/jre2/JapaneseStudy/tree/master/anki/plugins/morphman3
+* Files on GitHub: https://github.com/ChangSpivey/MorphMan
+* Old version: https://github.com/jre2/JapaneseStudy/tree/master/anki/plugins/morphman3)
 
 === What is it? ===
 
