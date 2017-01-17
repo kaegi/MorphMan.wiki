@@ -41,4 +41,4 @@ For best studying results you should always have a card with exactly one unknown
 
 You might freely share your MorphMan insights, tips and tricks here to help fellow MorphMan users! A GitHub account is required for that.
 
-You can find the old MorphMan wiki [here](https://github.com/ChangSpivey/MorphMan/wiki/Old-MorphMan-Wiki)), which should ideally be dropped for a more recent version. Please only copy still relevant and up-to-date information from that page to the rest of the wiki. Please do not edit the old page, as it is meant to be dropped!
+You can find the old MorphMan wiki [here](https://github.com/ChangSpivey/MorphMan/wiki/Old-MorphMan-Wiki). Please only copy still relevant and up-to-date information from that page to the rest of the wiki. Please do not edit the old page, as it is meant to be dropped!
