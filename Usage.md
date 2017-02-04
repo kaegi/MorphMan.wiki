@@ -1,4 +1,4 @@
-Cards generated with [SubtitleMemorize](https://github.com/ChangSpivey/SubtitleMemorize) will work out-of-the-box. No extra configuration needed.
+Cards generated with [SubtitleMemorize](https://github.com/kaegi/SubtitleMemorize) will work out-of-the-box. No extra configuration needed.
 
 Anki shortcuts (these are important for effective studying):
 -   `Ctrl-M`: regenerate morpheme database from your Anki cards and set due date for new cards. __You will have to do that after you import your language cards__. It is also advised to recalculate after reviewing your daily cards.
