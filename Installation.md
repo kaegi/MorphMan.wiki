@@ -1,4 +1,4 @@
-To install MorphMan download the latest .zip archive from the [here](https://github.com/ChangSpivey/MorphMan/releases)
+To install MorphMan download the latest .zip archive from the [here](https://github.com/kaegi/MorphMan/releases)
 and extract all files to your _Documents/Anki/addons_. Your folder structure should look like this:
 
 -   _Documents/Anki/addons/morph.py_
