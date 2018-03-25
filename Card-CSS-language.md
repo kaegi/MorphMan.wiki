@@ -5,7 +5,7 @@ In front and back template: `<span style="font-family: myfont; font-size: 50px; 
 
 In CSS
 
-`mtype=unknown] {
+`[mtype=unknown] {
 color: red;
 }`
 
