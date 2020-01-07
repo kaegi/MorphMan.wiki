@@ -6,6 +6,7 @@ and extract all files to your _Documents/Anki/addons_. Your folder structure sho
 
 This plugin works for following languages:
 -   Every language that uses spaces to separate its words (English, Russian, Spanish, etc.).
+-   Chinese. MorphMan includes [Jieba](https://github.com/fxsjy/jieba) internally, nothing needs to be installed.
 -   Japanese. In this case you will additionally need to install the _[Japanese Support](https://ankiweb.net/shared/info/3918629684)_ plugin in Anki.
 -   More languages can be easily added if that is requested and morpheme-splitting-tools are available for it.
 
